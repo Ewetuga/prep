@@ -96,11 +96,11 @@ export default function Home() {
             <ul className="mt-4 space-y-2 text-sm">{['Filter by exam, year, subject and topic', 'Instant answer and explanation', 'Diagram and image questions'].map((t) => <li key={t} className="flex gap-2"><Check className="h-4 w-4 text-success" />{t}</li>)}</ul>
             <Button as={Link} to="/examinations" variant="secondary" className="mt-6">Browse examinations</Button>
           </Card>
-          <Card className="bg-navy p-8 text-white">
-            <Timer className="h-8 w-8 text-sky-300" />
-            <h3 className="mt-4 text-2xl !text-white">Mock examinations that feel real</h3>
-            <p className="mt-2 text-slate-300">Countdown timer, question palette, mark-for-review and a submit confirmation, just like a real computer-based test. Get a full score breakdown at the end.</p>
-            <ul className="mt-4 space-y-2 text-sm text-slate-200">{['Countdown timer and auto-submit', 'Question palette and review marking', 'Score summary by subject'].map((t) => <li key={t} className="flex gap-2"><Check className="h-4 w-4 text-sky-300" />{t}</li>)}</ul>
+          <Card className="p-8 ">
+            <Timer className="h-8 w-8 text-brand" />
+            <h3 className="mt-4 text-2xl ">Mock examinations that feel real</h3>
+            <p className="mt-2 text-ink-muted">Countdown timer, question palette, mark-for-review and a submit confirmation, just like a real computer-based test. Get a full score breakdown at the end.</p>
+            <ul className="mt-4 space-y-2 text-sm ">{['Countdown timer and auto-submit', 'Question palette and review marking', 'Score summary by subject'].map((t) => <li key={t} className="flex gap-2"><Check className="h-4 w-4 text-success" />{t}</li>)}</ul>
             <Button as={Link} to="/register" className="mt-6">Try a mock exam</Button>
           </Card>
         </div>
